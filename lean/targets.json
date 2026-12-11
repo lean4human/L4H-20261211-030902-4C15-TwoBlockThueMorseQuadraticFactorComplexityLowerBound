@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-030902-4C15-TwoBlockThueMorseQuadraticFactorComplexityLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\kappa_{\\mathrm{TM}}$ be the two-block substitution from the first arXiv version of Dekking and Keane’s paper, with the following rules.\n$$\\kappa_{\\mathrm{TM}}(00)=001,\\qquad \\kappa_{\\mathrm{TM}}(01)=010,\\qquad \\kappa_{\\mathrm{TM}}(10)=101,\\qquad \\kappa_{\\mathrm{TM}}(11)=110.$$\nLet $x=x^{(00)}=x_0x_1\\cdots$ be the infinite binary fixed point with initial pair $00$. It has $x_0=x_1=0$ and satisfies the following equations for every integer $k\\ge 0$.\n$$x_{3k}=x_{2k},\\qquad x_{3k+1}=x_{2k+1},\\qquad x_{3k+2}=1-x_{2k+1}.$$\nFor each integer $n\\ge 1$, let $p^{(00)}(n)$ count the distinct contiguous factors of length $n$ in $x$.\n$$p^{(00)}(n)=\\#\\bigl\\{x_i x_{i+1}\\cdots x_{i+n-1}\\mid i\\in\\mathbb{Z}_{\\ge 0}\\bigr\\}.$$\nIs there a single real constant $c>0$ such that the following bound holds?\n$$\\exists c\\in\\mathbb{R}_{>0}\\ \\forall n\\in\\mathbb{Z}_{\\ge 1},\\qquad p^{(00)}(n)\\ge c\\,n^2.$$",
+          "title": "Dekking–Keane Conjecture 2 on the factor complexity of the Thue–Morse two-block fixed point",
+          "value": "The conjecture asks how fast the number of distinct factors grows in the infinite word produced by the specified two-block substitution. It asks for one positive quadratic lower bound that applies at every positive factor length."
+        },
+        "zh": {
+          "statement": "设 $\\kappa_{\\mathrm{TM}}$ 为 Dekking 与 Keane 论文首个 arXiv 版本中的二字母块替换，规则如下。\n$$\\kappa_{\\mathrm{TM}}(00)=001,\\qquad \\kappa_{\\mathrm{TM}}(01)=010,\\qquad \\kappa_{\\mathrm{TM}}(10)=101,\\qquad \\kappa_{\\mathrm{TM}}(11)=110.$$\n令 $x=x^{(00)}=x_0x_1\\cdots$ 为该替换以 $00$ 开头的无限二元不动点。它满足 $x_0=x_1=0$，且对每个整数 $k\\ge 0$ 满足以下等式。\n$$x_{3k}=x_{2k},\\qquad x_{3k+1}=x_{2k+1},\\qquad x_{3k+2}=1-x_{2k+1}.$$\n对每个整数 $n\\ge 1$，令 $p^{(00)}(n)$ 为 $x$ 中不同的长度为 $n$ 的连续因子数。\n$$p^{(00)}(n)=\\#\\bigl\\{x_i x_{i+1}\\cdots x_{i+n-1}\\mid i\\in\\mathbb{Z}_{\\ge 0}\\bigr\\}.$$\n是否存在一个统一的实常数 $c>0$，使得下列不等式成立？\n$$\\exists c\\in\\mathbb{R}_{>0}\\ \\forall n\\in\\mathbb{Z}_{\\ge 1},\\qquad p^{(00)}(n)\\ge c\\,n^2.$$",
+          "title": "Dekking–Keane 关于 Thue–Morse 二字母块替换不动点因子复杂度二次下界的猜想 2",
+          "value": "该猜想研究指定二字母块替换所产生的无限词中，不同因子数的增长速度，要求同一个正常数给出的二次下界对所有正整数因子长度同时成立。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Michel Dekking",
+          "Mike Keane"
+        ],
+        "locator": "Section 4, page 6, Conjecture 2 and the preceding paragraph on factor complexity. Page 5 gives the substitution table and the recurrence for the fixed point beginning with two zeros.",
+        "path": "README.md",
+        "prior_credit": "Michel Dekking and Mike Keane formulated Conjecture 2 and listed the first fourteen factor-complexity values in the first arXiv version of their paper. Michel Dekking 与 Mike Keane 在论文首个 arXiv 版本中提出猜想 2，并列出了因子复杂度的前十四个值。",
+        "revision": "8fef8e88e3d504525e5dd56bdd3a440dfa0c6982",
+        "sha256": "e41113289b28f66f0dd0ed767f0c3bae8f2c852e63f90ec5300ffc69c3cf04e3"
+      },
+      "state": "preparing",
+      "target_digest": "8dd2e29737fc4f2ee8420425e64bb53ddd27b8a49b059daac00fb3bcefa870e0"
+    }
+  }
 }
