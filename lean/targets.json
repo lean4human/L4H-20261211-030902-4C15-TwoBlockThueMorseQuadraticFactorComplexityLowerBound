@@ -24,6 +24,30 @@
           "value": "该猜想研究指定二字母块替换所产生的无限词中，不同因子数的增长速度，要求同一个正常数给出的二次下界对所有正整数因子长度同时成立。"
         }
       },
+      "review": {
+        "boundary_cases": "At block index zero the first two equalities are identities and the third forces a one at position two. Factor start zero and length one are included. The positive-length premise excludes length zero.",
+        "correspondence": {
+          "conclusion": "One positive real constant works for every positive integer length. The real-valued comparison places the factor count above or equal to that constant times the squared length.",
+          "correspondence": "The two seed equations and the three residue-class recurrences uniquely characterize the paper’s fixed point. The finite word subtype matches the factor set through componentwise equality at some natural start, and its cardinality is cast to the reals.",
+          "definitions": "Section 4, page 5 defines the two-block substitution and its seeded binary fixed point. The distinct length-specific contiguous factors are represented by Boolean words indexed by the finite type of positions.",
+          "hypotheses": "The substitution uses adjacent disjoint pairs from position zero and the fixed point starts with two zeros. Factor lengths are positive integers and factors may start at any nonnegative position.",
+          "reviewer": "site-review-WXlA13OpqBz4pPsZ2uwpsAXdPL5xXEG1nVo5SehoPt4",
+          "scope": "The target records Conjecture 2 for the particular fixed point and substitution table of the February 2022 first arXiv version. It includes every positive length and every possible occurrence start.",
+          "source_statement": "Michel Dekking and Mike Keane, arXiv:2202.13548v1, Section 4, page 6, Conjecture 2, asserts a uniform positive quadratic lower bound for the factor complexity of the fixed point beginning with two zeros."
+        },
+        "dependencies": "The target imports Mathlib for natural numbers, Boolean words over finite index types, cardinality and real arithmetic. Its proposition uses the paper’s substitution and factor complexity definitions.",
+        "domains": "Letters are Boolean, sequence and block indices and starts are natural numbers, factor offsets are finite indices, and the bound constant and comparison lie in the real numbers.",
+        "evidence": {
+          "audit_sha256": "5f047bd49acb321f23942d4bfecc49d71884e2401342a5062cba06b1fa3858ac",
+          "owner_pull_request": 1,
+          "proposal_sha256": "86cf99946c16a9a110ed8d31624f259acebc1252a7538967f1c10e3460aa15c6"
+        },
+        "nonvacuity": "The seed and recurrence define a word by strong induction because the needed predecessor index is smaller at each position from two onward. At every positive length its prefix is an occurring factor.",
+        "preparer": "site-publication-8fef8e88e3d504525e5dd56bdd3a440dfa0c6982",
+        "reviewer": "site-review-WXlA13OpqBz4pPsZ2uwpsAXdPL5xXEG1nVo5SehoPt4",
+        "source_sha256": "e41113289b28f66f0dd0ed767f0c3bae8f2c852e63f90ec5300ffc69c3cf04e3",
+        "target_digest": "8dd2e29737fc4f2ee8420425e64bb53ddd27b8a49b059daac00fb3bcefa870e0"
+      },
       "source": {
         "authors": [
           "Michel Dekking",
@@ -35,7 +59,7 @@
         "revision": "8fef8e88e3d504525e5dd56bdd3a440dfa0c6982",
         "sha256": "e41113289b28f66f0dd0ed767f0c3bae8f2c852e63f90ec5300ffc69c3cf04e3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8dd2e29737fc4f2ee8420425e64bb53ddd27b8a49b059daac00fb3bcefa870e0"
     }
   }
