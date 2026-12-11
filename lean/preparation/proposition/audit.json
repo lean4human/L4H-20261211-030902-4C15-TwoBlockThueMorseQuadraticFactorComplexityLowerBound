@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At block zero the equations at positions zero and one are identities, and the equation at position two gives the complement of the letter at position one.",
+      "clause": "seeded-two-block-fixed-point",
+      "conclusion": "Every output index is covered by the three remainders on division by three. The equalities together say that applying the block substitution gives the same infinite word.",
+      "definitions": "The four source outputs all copy the input pair in their first two positions and complement the pair’s second letter in their last position. Boolean negation realizes that complement.",
+      "dependencies": "The recurrence uses Boolean negation, natural-number arithmetic, and the disjoint-pair convention of Section 1 and the table in Section 4.",
+      "hypotheses": "The two initial positions are zero, as required by the source’s chosen prefix. Pairing begins at zero with the two consecutive inputs indexed by twice the block index and its successor.",
+      "nonvacuity": "The seeds at zero and one and the recurrence define a sequence by strong induction, since each input used at any output position from two onward has strictly smaller index. The same induction gives uniqueness.",
+      "quantifiers": "The existential sequence ranges over all Boolean words indexed by the naturals. Each candidate must satisfy all three equations for every natural block index.",
+      "scope_and_credit": "The fixed point and substitution come from Section 4, page 5 of the first arXiv version by Michel Dekking and Mike Keane.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The start may be zero, the final offset is one less than the length, and at length one the only offset is zero.",
+      "clause": "distinct-contiguous-factors",
+      "conclusion": "The componentwise condition produces a contiguous word of the prescribed length. Repeated occurrences of the same word determine the same subtype element for cardinality.",
+      "definitions": "A function from the finite type of offsets to Boolean letters represents a word. The subtype contains precisely the words realized at some start and its finite cardinality counts distinct words.",
+      "dependencies": "The encoding uses finite indices, Boolean functions and natural cardinality. Its real cast supplies the right side of the Lean inequality.",
+      "hypotheses": "The same seeded word supplies every letter. The start runs through all natural numbers and each offset is less than the positive factor length.",
+      "nonvacuity": "For every positive length the prefix at start zero gives a member of the subtype. Only finitely many Boolean functions exist on the finite offset type.",
+      "quantifiers": "For each factor length a word is counted if there is a natural start for which its letters agree with the fixed point at every finite offset.",
+      "scope_and_credit": "Dekking and Keane introduce the subword complexity of this fixed point immediately before Conjecture 2 on page 6. The listed values concern the first fourteen lengths.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Length one imposes the first instance of the bound, and length zero imposes no condition. Equality at a positive length is allowed by the non-strict inequality.",
+      "clause": "uniform-quadratic-lower-bound",
+      "conclusion": "The Lean inequality places the scaled square on the left of a less-than-or-equal sign and the factor count on the right, which gives the source’s lower-bound direction.",
+      "definitions": "The squared length is computed in the reals after casting the natural length. The distinct factor count is also cast from a natural number to a real number.",
+      "dependencies": "The conclusion depends on the seeded fixed point and its factor cardinalities. Mathlib supplies the real arithmetic and casts used in the inequality.",
+      "hypotheses": "Strict positivity applies to the real constant, and the premise that the length is at least one gives exactly the range specified by the authors.",
+      "nonvacuity": "The antecedent holds at length one and at every larger natural length. The fixed point contains both letters, so the length-one constraint bounds the positive constant by two.",
+      "quantifiers": "The existential positive real constant is chosen before the universal natural length. The bound is required at each length at least one.",
+      "scope_and_credit": "This is exactly Dekking and Keane’s Conjecture 2 on page 6 of the first arXiv version. Conjecture 4 separately concerns the frequency of the letter one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "86cf99946c16a9a110ed8d31624f259acebc1252a7538967f1c10e3460aa15c6",
+  "repository": "lean4human/L4H-20261211-030902-4C15-TwoBlockThueMorseQuadraticFactorComplexityLowerBound",
+  "reviewer_operation": "site-review-WXlA13OpqBz4pPsZ2uwpsAXdPL5xXEG1nVo5SehoPt4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript reproduces the first arXiv version’s Section 4 substitution table and recurrence, specifies the fixed point starting with two zeros, defines the distinct contiguous factors and states the bound from Conjecture 2. The Lean target uses exactly that fixed point and cardinality, with an unbounded natural occurrence start and a single positive real constant before the quantifier over all positive lengths. This preserves the definitions, hypotheses, quantifiers and lower-bound direction of the complete original conjecture.",
+  "source_digest": "e41113289b28f66f0dd0ed767f0c3bae8f2c852e63f90ec5300ffc69c3cf04e3",
+  "target_id": "proposition"
+}
